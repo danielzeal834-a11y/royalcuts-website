@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Cuts Barber Shop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    text-align: center;
+    scroll-behavior: smooth;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: black;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: gold;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 20px;
+    background: linear-gradient(black, #222);
+    animation: fadeIn 2s ease-in;
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+.btn {
+    background: gold;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    animation: fadeUp 1.5s ease-in;
+}
+
+/* PRICE CARDS */
+.price-card {
+    background: #1c1c1c;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px gold;
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact-box {
+    background: #1c1c1c;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#prices">Prices</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Royal Cuts Barber Shop</h1>
+    <p>Premium Cuts. Clean Style. Professional Finish.</p>
+    <a href="https://wa.me/2348012345678" class="btn">Book on WhatsApp</a>
+</div>
+
+<section id="prices">
+    <h2>Our Prices</h2>
+
+    <div class="price-card">
+        <h3>Classic Haircut</h3>
+        <p>₦3,000</p>
+    </div>
+
+    <div class="price-card">
+        <h3>Skin Fade</h3>
+        <p>₦4,000</p>
+    </div>
+
+    <div class="price-card">
+        <h3>Beard Grooming</h3>
+        <p>₦2,000</p>
+    </div>
+</section>
+
+<section id="hours">
+    <h2>Opening Hours</h2>
+    <p>Monday - Saturday: 9AM - 8PM</p>
+    <p>Sunday: 12PM - 6PM</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+        <p>📍 Location: Lagos, Nigeria</p>
+        <p>📞 Phone: 080-3432-0143</p>
+        <p>📧 Email: royalcuts@email.com</p>
+        <a href="https://wa.me/2348034320143" class="btn">Chat on WhatsApp</a>
+    </div>
+</section>
+
+</body>
+                           </html>
